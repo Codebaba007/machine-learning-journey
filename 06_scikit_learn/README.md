@@ -29,12 +29,10 @@ This section covers Scikit-learn, the main Python library used to learn and prac
 
 ## Current Progress
 - Current Section: Scikit-learn
-- Current Day: Day 15
-- Current Topic: Handling Imbalanced Datasets
-- Completed Days: 15
-- Next Topic: Model Persistence and Saving Trained Models
-
-
+- Current Day: Day 16
+- Current Topic: Model Persistence and Saving Trained Models
+- Completed Days: 16
+- Next Topic: Classification Threshold Tuning and Probability Calibration
 ---
 
 ## Day 1 — Scikit-learn Foundations and Train/Test Split
@@ -734,5 +732,32 @@ To express them as percentages:
 `Percentage = Metric × 100`
 
 A high accuracy score does not automatically mean a model performs well on the minority class.
+
+---
+## Day 16 — Model Persistence and Saving Trained Models
+
+### Topics Covered
+- Why model persistence matters (separating training from inference)
+- Saving and loading trained models with `joblib`
+- Verifying identical predictions before and after loading
+- Saving complete preprocessing + estimator pipelines (`ColumnTransformer` + `Pipeline`)
+- Bundling model metadata (feature names, evaluation metrics, Scikit-learn version, timestamp)
+- Compression levels and artifact hygiene
+
+### Notes
+- `notes/16_model_persistence.py`
+
+### Exercise
+- `exercises/exercise_16.py`
+
+### Mini Project
+- `mini_projects/model_persistence_analysis.py`
+
+### Key Learnings
+- Model persistence saves a trained estimator to disk so predictions can be generated later without retraining from scratch.
+- `joblib` is preferred over standard `pickle` for Scikit-learn objects because it serializes large NumPy arrays faster and supports built-in compression (`compress=3`).
+- Never save only the classifier while discarding fitted transformers; always save the entire `Pipeline` so training means, standard deviations, medians, and one-hot encodings are applied identically at inference time.
+- Refitting preprocessing on new incoming inference batches causes silent prediction corruption or feature-dimension crashes.
+- Storing metadata alongside the saved pipeline (`feature_names`, `metrics`, `sklearn_version`, `saved_at`) prevents schema mismatches and library compatibility surprises.
 
 ---
