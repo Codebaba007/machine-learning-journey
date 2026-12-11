@@ -26,13 +26,13 @@ This section covers Scikit-learn, the main Python library used to learn and prac
 
 ---
 
-
 ## Current Progress
 - Current Section: Scikit-learn
-- Current Day: Day 16
-- Current Topic: Model Persistence and Saving Trained Models
-- Completed Days: 16
-- Next Topic: Classification Threshold Tuning and Probability Calibration
+- Current Day: Day 17
+- Current Topic: Classification Threshold Tuning
+- Completed Days: 17
+- Next Topic: ROC Curves, ROC-AUC, and Precision-Recall Curves
+
 ---
 
 ## Day 1 — Scikit-learn Foundations and Train/Test Split
@@ -760,4 +760,30 @@ A high accuracy score does not automatically mean a model performs well on the m
 - Refitting preprocessing on new incoming inference batches causes silent prediction corruption or feature-dimension crashes.
 - Storing metadata alongside the saved pipeline (`feature_names`, `metrics`, `sklearn_version`, `saved_at`) prevents schema mismatches and library compatibility surprises.
 
+---
+
+## Day 17 — Classification Threshold Tuning
+
+### Topics Covered
+- Classification decision thresholds
+- `predict_proba()`
+- Default 0.5 threshold
+- Custom threshold selection
+- Precision-recall tradeoff
+- Train/validation/test split
+- Selecting thresholds using F1-score
+- Final evaluation on untouched test data
+
+### Files
+- Notes: `notes/17_classification_thresholds.py`
+- Exercise: `exercises/exercise_17.py`
+- Mini Project: `mini_projects/threshold_tuning_analysis.py`
+
+### Key Learnings
+- Thresholds convert predicted probabilities into class labels.
+- Lower thresholds generally increase recall.
+- Higher thresholds generally increase precision.
+- Validation data should be used for threshold selection.
+- Test data should remain untouched until final evaluation.
+- Threshold selection should reflect the costs of false positives and false negatives.
 ---
