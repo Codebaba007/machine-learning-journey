@@ -28,10 +28,10 @@ This section covers Scikit-learn, the main Python library used to learn and prac
 
 ## Current Progress
 - Current Section: Scikit-learn
-- Current Day: Day 17
-- Current Topic: Classification Threshold Tuning
-- Completed Days: 17
-- Next Topic: ROC Curves, ROC-AUC, and Precision-Recall Curves
+- Current Day: Day 18
+- Current Topic: ROC Curves, ROC-AUC, and Precision-Recall Curves
+- Completed Days: 18
+- Next Topic: Probability Calibration
 
 ---
 
@@ -786,4 +786,30 @@ A high accuracy score does not automatically mean a model performs well on the m
 - Validation data should be used for threshold selection.
 - Test data should remain untouched until final evaluation.
 - Threshold selection should reflect the costs of false positives and false negatives.
+---
+
+## Day 18 — ROC Curves, ROC-AUC, and Precision-Recall Curves
+
+### Topics Covered
+- ROC Curve
+- True Positive Rate (TPR)
+- False Positive Rate (FPR)
+- ROC-AUC
+- Precision-Recall Curve
+- Average Precision (AP)
+- Comparing classification models
+- Evaluating imbalanced datasets
+
+### Files
+- Notes: `notes/18_roc_auc_precision_recall.py`
+- Exercise: `exercises/exercise_18.py`
+- Mini Project: `mini_projects/classification_curve_analysis.py`
+
+### Key Learnings
+- ROC curves show the relationship between TPR and FPR across thresholds.
+- ROC-AUC measures a model's ability to rank positive examples above negative examples.
+- Precision-Recall curves show the tradeoff between precision and recall.
+- Average Precision summarizes precision-recall performance.
+- Precision-Recall analysis is particularly useful for imbalanced datasets.
+- Model evaluation should consider the problem and class distribution, not just one metric.
 ---
