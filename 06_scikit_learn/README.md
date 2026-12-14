@@ -28,10 +28,10 @@ This section covers Scikit-learn, the main Python library used to learn and prac
 
 ## Current Progress
 - Current Section: Scikit-learn
-- Current Day: Day 18
-- Current Topic: ROC Curves, ROC-AUC, and Precision-Recall Curves
-- Completed Days: 18
-- Next Topic: Probability Calibration
+- Current Day: Day 19
+- Current Topic: Probability Calibration
+- Completed Days: 19
+- Next Topic: Cost-Sensitive Classification
 
 ---
 
@@ -812,4 +812,32 @@ A high accuracy score does not automatically mean a model performs well on the m
 - Average Precision summarizes precision-recall performance.
 - Precision-Recall analysis is particularly useful for imbalanced datasets.
 - Model evaluation should consider the problem and class distribution, not just one metric.
+---
+
+## Day 19 — Probability Calibration
+
+### Topics Covered
+- Probability calibration
+- Reliability diagrams and calibration curves
+- Brier Score
+- Log Loss
+- `CalibratedClassifierCV`
+- Sigmoid (Platt) calibration
+- Isotonic calibration
+- Comparing calibrated and uncalibrated models
+- Calibration with imbalanced datasets
+
+### Files
+- Notes: `notes/19_probability_calibration.py`
+- Exercise: `exercises/exercise_19.py`
+- Mini Project: `mini_projects/probability_calibration_analysis.py`
+
+### Key Learnings
+- Calibration measures how closely predicted probabilities match actual outcomes.
+- Reliability diagrams help visualize calibration.
+- Brier Score and Log Loss evaluate probabilistic predictions.
+- Sigmoid and isotonic regression can improve probability calibration.
+- Isotonic calibration is more flexible but generally needs more data.
+- Calibration is different from classification accuracy and ranking performance.
+- Calibration must be fitted using training data, leaving the test set untouched.
 ---
