@@ -28,10 +28,10 @@ This section covers Scikit-learn, the main Python library used to learn and prac
 
 ## Current Progress
 - Current Section: Scikit-learn
-- Current Day: Day 19
-- Current Topic: Probability Calibration
-- Completed Days: 19
-- Next Topic: Cost-Sensitive Classification
+- Current Day: Day 20
+- Current Topic: Cost-Sensitive Classification
+- Completed Days: 20
+- Next Topic: Model Comparison and Selection
 
 ---
 
@@ -840,4 +840,33 @@ A high accuracy score does not automatically mean a model performs well on the m
 - Isotonic calibration is more flexible but generally needs more data.
 - Calibration is different from classification accuracy and ranking performance.
 - Calibration must be fitted using training data, leaving the test set untouched.
+---
+
+## Day 20 — Cost-Sensitive Classification
+
+### Topics Covered
+- Cost-sensitive classification
+- False Positive and False Negative costs
+- Classification cost matrices
+- Expected cost calculations
+- Cost-sensitive threshold selection
+- Class weighting with `class_weight`
+- Individual sample weighting with `sample_weight`
+- Comparing classifiers using business costs
+- Fraud detection case study
+
+### Files
+- Notes: `notes/20_cost_sensitive_classification.py`
+- Exercise: `exercises/exercise_20.py`
+- Mini Project: `mini_projects/cost_sensitive_classification.py`
+
+### Key Learnings
+- Classification mistakes can have different financial consequences.
+- A cost matrix helps quantify the consequences of prediction outcomes.
+- Expected cost can guide classification decisions.
+- The optimal classification threshold depends on the relative costs of false positives and false negatives.
+- Class weights influence how a model learns from different classes.
+- Sample weights assign different importance to individual training examples.
+- Threshold tuning, class weighting, and sample weighting solve related but different problems.
+- Threshold selection should use validation data, with final evaluation on untouched test data.
 ---
