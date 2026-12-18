@@ -28,10 +28,10 @@ This section covers Scikit-learn, the main Python library used to learn and prac
 
 ## Current Progress
 - Current Section: Scikit-learn
-- Current Day: Day 20
-- Current Topic: Cost-Sensitive Classification
-- Completed Days: 20
-- Next Topic: Model Comparison and Selection
+- Current Day: Day 21
+- Current Topic: Model Comparison and Selection
+- Completed Days: 21
+- Next Topic: Model Evaluation and Error Analysis
 
 ---
 
@@ -869,4 +869,36 @@ A high accuracy score does not automatically mean a model performs well on the m
 - Sample weights assign different importance to individual training examples.
 - Threshold tuning, class weighting, and sample weighting solve related but different problems.
 - Threshold selection should use validation data, with final evaluation on untouched test data.
+---
+
+## Day 21 — Model Comparison and Selection
+
+### Topics Covered
+- Comparing multiple classification algorithms
+- Model evaluation using multiple metrics
+- Accuracy, Precision, Recall, and F1-score
+- K-Fold Cross-Validation
+- `cross_val_score()`
+- `cross_validate()`
+- Comparing mean performance and standard deviation
+- Selecting the best-performing model
+- Avoiding test data leakage
+- Final model evaluation
+
+### Files
+- Notes: `notes/21_model_comparison_selection.py`
+- Exercise: `exercises/exercise_21.py`
+- Mini Project: `mini_projects/model_comparison_analysis.py`
+
+### Key Learnings
+- Different algorithms perform differently depending on the dataset.
+- Models should be compared using the same evaluation strategy.
+- Accuracy alone is not always sufficient for model selection.
+- Cross-validation provides a more reliable estimate of model performance.
+- `cross_val_score()` evaluates a single metric.
+- `cross_validate()` supports multiple evaluation metrics.
+- Mean scores indicate average performance, while standard deviation indicates variation.
+- Model selection should happen using training data and cross-validation.
+- The test set should remain untouched until final evaluation.
+- Practical model selection should also consider interpretability, computational cost, and deployment requirements.
 ---
