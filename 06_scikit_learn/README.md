@@ -28,10 +28,10 @@ This section covers Scikit-learn, the main Python library used to learn and prac
 
 ## Current Progress
 - Current Section: Scikit-learn
-- Current Day: Day 21
-- Current Topic: Model Comparison and Selection
-- Completed Days: 21
-- Next Topic: Model Evaluation and Error Analysis
+- Current Day: Day 22
+- Current Topic: Model Evaluation and Error Analysis
+- Completed Days: 22
+- Next Topic: Learning Curves and Validation Curves
 
 ---
 
@@ -901,4 +901,34 @@ A high accuracy score does not automatically mean a model performs well on the m
 - Model selection should happen using training data and cross-validation.
 - The test set should remain untouched until final evaluation.
 - Practical model selection should also consider interpretability, computational cost, and deployment requirements.
+---
+
+## Day 22 — Model Evaluation and Error Analysis
+
+### Topics Covered
+- Confusion matrix analysis
+- Identifying False Positives and False Negatives
+- Inspecting misclassified samples
+- Prediction confidence analysis
+- Error analysis with NumPy and Pandas
+- Group-level model performance
+- Regression residual analysis
+- Residual plots and diagnostic patterns
+- Identifying model weaknesses
+
+### Files
+- Notes: `notes/22_model_evaluation_error_analysis.py`
+- Exercise: `exercises/exercise_22.py`
+- Mini Project: `mini_projects/model_error_analysis.py`
+
+### Key Learnings
+- Overall metrics describe performance but do not explain individual prediction errors.
+- Confusion matrices reveal the types of classification mistakes.
+- Misclassified observations can be inspected using NumPy and Pandas.
+- Highly confident incorrect predictions deserve closer investigation.
+- Group-level analysis can reveal weaknesses hidden by aggregate metrics.
+- Regression residuals are the differences between actual and predicted values.
+- Residual plots can reveal systematic patterns, outliers, and unequal error variance.
+- Error analysis helps guide data quality improvements, feature engineering, and model selection.
+- Improvements should be validated without repeatedly using the final test set.
 ---
